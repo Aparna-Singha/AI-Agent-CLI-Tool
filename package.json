@@ -1,0 +1,28 @@
+{
+  "name": "ai-agent-cli-tool",
+  "version": "1.0.0",
+  "description": "Assignment 02 - Gemini-powered Node.js conversational CLI agent with a visible reasoning loop and file-generation tools.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "cli",
+    "gemini",
+    "google-genai",
+    "nodejs",
+    "assignment"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "dotenv": "^16.4.7"
+  }
+}
